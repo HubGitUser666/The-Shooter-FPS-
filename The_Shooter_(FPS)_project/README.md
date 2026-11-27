@@ -22,7 +22,6 @@ Shoot them or die
 
 ## Project structure
 
-```
 The Shooter (FPS)/
   main.js              — Electron main process
   preload.js           — Secure preload bridge
