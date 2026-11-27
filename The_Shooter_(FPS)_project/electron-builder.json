@@ -1,0 +1,33 @@
+{
+  "appId": "com.theshooterfps.app",
+  "productName": "The Shooter (FPS)",
+  "files": [
+    "main.js",
+    "preload.js",
+    "index.html",
+    "style.css",
+    "script.js",
+    "assets/**/*"
+  ],
+  "directories": {
+    "output": "dist",
+    "buildResources": "build"
+  },
+  "win": {
+    "target": [
+      "portable",
+      "nsis"
+    ]
+  },
+  "portable": {
+    "artifactName": "${productName}-${version}-Portable.${ext}"
+  },
+  "nsis": {
+    "artifactName": "${productName}-${version}-Setup.${ext}",
+    "oneClick": false,
+    "perMachine": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true
+  },
+  "compression": "maximum"
+}
