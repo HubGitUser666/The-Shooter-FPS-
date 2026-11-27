@@ -34,4 +34,3 @@ The Shooter (FPS)/
   build.bat            — Windows build launcher (no CMD window shown)
   build.vbs            — Hidden launcher for the PowerShell GUI
   build.ps1            — Graphical build progress window + hidden build
-```
